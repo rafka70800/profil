@@ -1,10 +1,19 @@
 
-import './App.css'
-
+import './App.css';
+import Sidebar from './Component/sidebar';
+import Content from './Component/Content';
+import Navbar from './Component/Navbar';
 function App() {
   return (
     <>
-    <p className=''>Rafka Umar fadilah</p>
+    <Sidebar />
+
+    <Content Content="ini adalah web"/>
+    <Navbar />
+    
+
+    
+
     </>
   )
 }
